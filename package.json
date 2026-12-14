@@ -1,0 +1,28 @@
+{
+  "name": "medisphere-react",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "auth-server": "node server/auth.js"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.13.0",
+    "@vitejs/plugin-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-redux": "^9.3.0",
+    "react-router-dom": "^7.18.7",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "jsdom": "^31.1.0",
+    "vitest": "^5.1.2"
+  }
+}
